@@ -1,0 +1,26 @@
+{
+  "name": "nik-ktp-api",
+  "version": "1.0.0",
+  "description": "API Express sederhana untuk membaca dan memvalidasi NIK KTP Indonesia dengan Swagger UI untuk testing.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "keywords": [
+    "nik",
+    "ktp",
+    "indonesia",
+    "express",
+    "swagger"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1",
+    "multer": "^1.4.5-lts.1",
+    "tesseract.js": "^5.1.0",
+    "sharp": "^0.33.5"
+  }
+}
